@@ -1,8 +1,8 @@
 **Bus Forge Community Edition is free to download and use.**
 
-Real-time DSP and DAW host stability update for the Bus Forge stereo mix bus plugin across VST3, Audio Unit, and standalone.
+Bus Forge 0.1.6: Crisp compact metering, preset loudness balance & UI polish.
 
-- Eliminated a UI context re-entrancy lock bug in preset selection and hardened stereo mix bus dynamic EQ, compression, saturation, and limiting with NaN/subnormal protection.
-- Strengthened VST3 and Audio Unit host view lifecycle guards, loudness-matched A/B presets and Mix Assist preview persistence, and bounded atomic file IO.
+- Fixed compact horizontal stereo meter label spacing in Chinese and narrow windows while keeping 6-stage mastering visuals sharp.
+- Unified factory preset loudness balance, VST3 entry handling, and licensing runtime across standalone and plugin hosts.
 
 For features and platform downloads, see the official [Bus Forge product page](https://hannes-software.com/bus-forge/).
