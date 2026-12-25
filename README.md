@@ -13,13 +13,13 @@ Compare the quietest and loudest parts of your track. Blend two settings or audi
 
 [Download Community Edition](https://hannes-software.com/bus-forge/download/) · [Watch demo](https://hannes-software.com/watch/bus-forge/) · [Product guide](https://hannes-software.com/bus-forge/) · [Help](https://hannes-software.com/bus-forge/help/) · [Report a bug](https://github.com/hannes-wan/bus-forge-official/issues/new?template=bug_report.yml)
 
-## Download Bus Forge 0.1.7
+## Download Bus Forge 0.1.8
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [bus-forge-0.1.7-linux-x64.AppImage](https://github.com/hannes-wan/bus-forge-official/releases/download/v0.1.7/bus-forge-0.1.7-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [bus-forge-0.1.7-macos-universal.dmg](https://github.com/hannes-wan/bus-forge-official/releases/download/v0.1.7/bus-forge-0.1.7-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [bus-forge-0.1.7-windows-x64-setup.exe](https://github.com/hannes-wan/bus-forge-official/releases/download/v0.1.7/bus-forge-0.1.7-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [bus-forge-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/bus-forge-official/releases/download/v0.1.8/bus-forge-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [bus-forge-0.1.8-macos-universal.dmg](https://github.com/hannes-wan/bus-forge-official/releases/download/v0.1.8/bus-forge-0.1.8-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [bus-forge-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/bus-forge-official/releases/download/v0.1.8/bus-forge-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/bus-forge/download/).
 
@@ -80,37 +80,37 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Mix bus overview
 
-![Mix bus overview — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/master-bus-cf18f92e59.webp)
+![Mix bus overview — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/master-bus-93651aad7a.webp)
 
 Watch the spectrum change as you adjust the processing chain.
 
 ### Mix Assist
 
-![Mix Assist — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/assistant-418cb5e8fc.webp)
+![Mix Assist — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/assistant-6267c17be5.webp)
 
 Compare loudness and true peak on the same section of both waveforms.
 
 ### Stereo field
 
-![Stereo field — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/stereo-field-3f02c53b3c.webp)
+![Stereo field — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/stereo-field-1f6fe554e6.webp)
 
 Compare the left and right channels with the mono sum.
 
 ### Dynamic EQ
 
-![Dynamic EQ — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/dynamic-eq-ecc1bfe2d4.webp)
+![Dynamic EQ — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/dynamic-eq-ed6c8c6f89.webp)
 
 See which bands dip when a note jumps out.
 
 ### Colour
 
-![Colour — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/colour-a352ba8d21.webp)
+![Colour — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/colour-245613bd5f.webp)
 
 See how saturation changes the waveform and the harmonics.
 
 ### Limiter
 
-![Limiter — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/limiter-2802f65635.webp)
+![Limiter — Bus Forge](https://images.hannes-software.com/assets/bus-forge/screenshots/limiter-ec2d014808.webp)
 
 Follow gain reduction across the loudest peaks.
 
@@ -158,6 +158,13 @@ Export uses the settings you applied. Temporary previews, loudness matching and 
 <summary><strong>Can I use a mono source?</strong></summary>
 
 Yes. The app opens mono and stereo files. The plug-in accepts a mono or stereo input and sends a stereo output.
+
+</details>
+
+<details>
+<summary><strong>Why does my whole mix dip when the kick hits?</strong></summary>
+
+The kick may be driving the mix bus compressor. In Bus Forge, load Silk Radio and match the loudness. Loop the same bars and compare Compression mix at 0% and 58%. If the dip returns at 58%, raise Sidechain low cut a little. The compressor reacts less to the kick’s low end while the bass stays in the mix.
 
 </details>
 
